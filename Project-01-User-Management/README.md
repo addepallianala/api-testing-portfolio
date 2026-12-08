@@ -11,7 +11,6 @@ This project demonstrates practical API testing using Postman and JSONPlaceholde
 - Validate JSON response fields and data types.
 - Perform positive and negative testing.
 - Write automated JavaScript assertions.
-- Practise request chaining and environment variables.
 
 ## API Requests
 
@@ -23,7 +22,6 @@ This project demonstrates practical API testing using Postman and JSONPlaceholde
 | Update user | PUT | /users/1 |
 | Update email | PATCH | /users/1 |
 | Delete user | DELETE | /users/1 |
-| Get user posts | GET | /users/1/posts |
 
 ## Tools Used
 - Postman
@@ -43,5 +41,19 @@ This project demonstrates practical API testing using Postman and JSONPlaceholde
 ## Important Note
 JSONPlaceholder is a mock testing API. Write operations are simulated and do not permanently update its database.
 
+## Test Execution Results
+
+The Postman Collection Runner was used to execute the API test collection.
+
+| Result | Count |
+|---|---:|
+| Total tests | 26 |
+| Passed | 26 |
+| Failed | 0 |
+
+**Overall Result:** All 26 tests passed successfully.
+
+
+
 ## Learning Outcomes
-This project helped me understand REST API testing, Postman request creation, automated response validation, variables, environments and request chaining.
+This project helped me understand REST API testing, Postman request creation, automated response validation, variables, environments.
